@@ -18,8 +18,4 @@
 - **Analytics** — SLA clocks, case ageing, and KPI reporting that reconcile to the tracker.
 - **Delivery** — test-first changes, reviewed diffs, and evidence recorded in the repository.
 
-<p align="center">
-  <a href="https://github.com/MedSolAutomation/PAC-Pilot"><strong>PAC Pilot</strong></a> — the delivery workspace behind the work
-</p>
-
 <p align="center"><sub>Medical Solutions Business Services Philippines</sub></p>
